@@ -1,0 +1,111 @@
+/* --- Reset Dasar --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Latar belakang gelap khas website olahraga modern */
+    background-color: #111111;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 15px;
+    background-image: radial-gradient(circle at 50% 0%, #2a0000 0%, #111111 70%); /* Sedikit pantulan merah gelap di atas */
+}
+
+/* --- Container Utama --- */
+.container {
+    width: 100%;
+    max-width: 450px; 
+    text-align: center;
+}
+
+/* --- Bagian Profil --- */
+.profile-section {
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pre-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: #c70101; /* Merah Manchester United */
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.profile-name {
+    font-family: 'Bebas Neue', cursive; /* Font tebal ala headline olahraga */
+    font-size: 48px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+/* Garis aksen merah di bawah nama */
+.accent-line {
+    width: 60px;
+    height: 4px;
+    background-color: #c70101;
+    margin-bottom: 20px;
+}
+
+.profile-bio {
+    font-size: 14px;
+    color: #a0a0a0;
+    font-weight: 400;
+}
+
+/* --- Bagian Tombol Link --- */
+.links-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.link-btn {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a1a; /* Hitam pekat */
+    color: #ffffff;
+    padding: 18px 24px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-left: 4px solid #c70101; /* Garis tepi merah tebal di kiri */
+    border-top: 1px solid #333;
+    border-right: 1px solid #333;
+    border-bottom: 1px solid #333;
+    transition: all 0.3s ease;
+}
+
+/* Efek saat tombol disorot kursor (hover) */
+.link-btn:hover {
+    background-color: #c70101; /* Berubah jadi merah MU penuh */
+    border-color: #c70101;
+    color: #ffffff;
+    transform: translateX(5px); /* Tombol sedikit bergeser ke kanan, bukan ke atas */
+}
+
+.arrow {
+    font-size: 18px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.link-btn:hover .arrow {
+    transform: translateX(5px);
+}
